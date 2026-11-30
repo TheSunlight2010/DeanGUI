@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/cvjhvc/vexsaken/refs/heads/main/vex-main.loader"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/cvjhvc/vexsaken/e1df258301fa5b8542323673a1868091cfa2b3a9/vex-main.loader"))()
