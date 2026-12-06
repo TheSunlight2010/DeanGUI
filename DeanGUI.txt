@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/Veloraios/Flicker-Script/refs/heads/main/rayfield.lua")()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kontentcreator/sirlarpsalot-scripts/refs/heads/main/flicker.luau")()
